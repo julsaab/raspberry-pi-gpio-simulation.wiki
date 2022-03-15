@@ -1,5 +1,3 @@
-# Raspberry Pi GUI GPIO Simulator (Java)
-
 ## Introduction
 
 This project was created to allow students to simulate General Purpose Input Output (GPIO) triggers on their PC or on a

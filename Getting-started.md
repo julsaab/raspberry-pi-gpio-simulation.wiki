@@ -1,5 +1,3 @@
-## Introduction
-
 This project was created to allow students to simulate General Purpose Input Output (GPIO) triggers on their PC or on a
 virtual machine, without the need of having an actual Raspberry Pi. So, simply put, it's a Raspberry Pi GPIO Simulator
 written in Java.
